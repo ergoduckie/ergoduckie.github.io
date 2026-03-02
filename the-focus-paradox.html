@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Focus Paradox</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --paper: #f8f5f0;
+    --accent: #c23a22;
+    --muted: #6b6259;
+    --rule: #d4cfc7;
+    --link: #8b4513;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  article {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 80px 24px 120px;
+  }
+
+  .category {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+  }
+
+  .subtitle {
+    font-size: 22px;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 40px;
+  }
+
+  .meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 48px;
+  }
+
+  p {
+    margin-bottom: 24px;
+  }
+
+  h2 {
+    font-weight: 500;
+    font-size: 26px;
+    margin-top: 52px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+  }
+
+  .lead {
+    font-size: 22px;
+    line-height: 1.65;
+    font-weight: 300;
+    margin-bottom: 32px;
+  }
+
+  blockquote {
+    border-left: 3px solid var(--accent);
+    padding-left: 24px;
+    margin: 36px 0;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  .separator {
+    text-align: center;
+    margin: 48px 0;
+    color: var(--rule);
+    font-size: 24px;
+    letter-spacing: 12px;
+  }
+
+  .closing {
+    margin-top: 48px;
+    padding-top: 40px;
+    border-top: 1px solid var(--rule);
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  strong { font-weight: 500; }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-color: rgba(139, 69, 19, 0.3);
+    text-underline-offset: 3px;
+    transition: text-decoration-color 0.2s;
+  }
+
+  a:hover {
+    text-decoration-color: var(--link);
+  }
+
+  .sources {
+    margin-top: 64px;
+    padding-top: 40px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .sources h3 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 20px;
+  }
+
+  .sources ol {
+    padding-left: 24px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--muted);
+  }
+
+  .sources li {
+    margin-bottom: 8px;
+  }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 34px; }
+    .subtitle { font-size: 19px; }
+    article { padding: 48px 20px 80px; }
+    body { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+<article>
+  <div class="category">Startups & Leadership</div>
+  <h1>The Focus Paradox</h1>
+  <div class="subtitle">When telling everyone to focus becomes the distraction</div>
+  <div class="meta">March 2026 &nbsp;·&nbsp; 6 min read</div>
+
+  <p class="lead">There's a recurring pattern in startups &mdash; usually after the first product ships and the big fundraise closes &mdash; where leadership correctly diagnoses that the company isn't moving fast enough, and then makes it slower.</p>
+
+  <p>The <a href="https://startupgenome.com/articles/a-deep-dive-into-the-anatomy-of-premature-scaling">Startup Genome Project</a>, which studied over 3,200 high-growth technology startups, found that 70% scaled prematurely along at least one dimension &mdash; product, team, spending, or process &mdash; and that premature scaling was the leading cause of startup failure overall. The researchers offered a memorable summary of the pattern: successful startups succeed because they are good searchers; failed startups achieve failure by efficiently executing the irrelevant.</p>
+
+  <p>That finding haunts a specific moment in a company's life. The founding energy that carried the team through v1 has dissipated. Roles have gotten murkier. Priorities have multiplied. Something needs to change. So leadership does what leaders do: they communicate. Required reading gets assigned. Cultural frameworks get imported from VC blogs. Weekly alignment rituals appear on the calendar. Team leads present their strategic vision in rotating forums. Slack fills with eloquent messages about <a href="https://a16z.com/peacetime-ceo-wartime-ceo/">wartime mindsets</a>, ruthless prioritization, and treating every hour like it matters.</p>
+
+  <p>Each intervention seems reasonable in isolation. In aggregate, they are the unfocused behavior they're trying to eliminate. The person telling you to treat every hour like it matters is also asking you to stop what you're doing and read a management essay. The person calling for ruthless prioritization is adding a recurring leadership exercise to the calendar.</p>
+
+  <p>This is the focus paradox. Nobody sees the contradiction, because alignment work <em>feels</em> like progress. Jeffrey Pfeffer and Robert Sutton, in their Stanford research published as <a href="https://www.gsb.stanford.edu/faculty-research/books/knowing-doing-gap-how-smart-companies-turn-knowledge-action"><em>The Knowing-Doing Gap</em></a>, gave this phenomenon a name: the "smart talk trap" &mdash; the tendency for organizations to treat plans, analysis, meetings, and presentations as substitutes for action rather than precursors to it. The trap is especially seductive for leadership teams, because the talking <em>is</em> their work &mdash; or at least, it feels that way.</p>
+
+  <h2>The cost of communication overhead</h2>
+
+  <p>The scale of this problem is well-documented. A <a href="https://hbr.org/2017/07/stop-the-meeting-madness">Harvard Business School study by Perlow, Hadley, and Eun</a>, published in <em>Harvard Business Review</em>, found that executives now spend an average of nearly 23 hours per week in meetings &mdash; more than double the average in the 1960s. Of the senior managers they surveyed, 71% described their meetings as unproductive and inefficient, 65% said meetings prevented them from completing their own work, and 64% said meetings came at the expense of deep thinking. The researchers found that dysfunctional meeting behaviors were associated with lower levels of market share, innovation, and employment stability.</p>
+
+  <p>Microsoft's <a href="https://www.microsoft.com/en-us/worklab/work-trend-index">2023 Work Trend Index</a>, drawing on data from 31,000 workers across 31 countries and trillions of Microsoft 365 productivity signals, found that 57% of the average employee's day is spent communicating &mdash; in meetings, email, and chat &mdash; leaving 43% for actual creation. The top productivity disruptor identified in the survey was inefficient meetings. Two-thirds of respondents reported they lack sufficient uninterrupted focus time during the workday.</p>
+
+  <p>The cognitive toll compounds this. A <a href="https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday">follow-up study from Microsoft's 2025 Work Trend Index</a> found that the average employee using Microsoft 365 is interrupted every two minutes by a meeting, email, or notification. Half of all meetings occur between 9&ndash;11 a.m. and 1&ndash;3 p.m. &mdash; precisely the hours when circadian research shows most people are capable of their deepest work. Separate research from Microsoft's Human Factors Lab showed that back-to-back meetings without breaks cause cumulative beta-wave stress buildup visible on EEG, degrading cognitive performance over the course of a day.</p>
+
+  <p>Cal Newport, the Georgetown computer scientist, has a useful term for this in his book <a href="https://www.amazon.com/Slow-Productivity-Accomplishment-Without-Burnout/dp/0593544854"><em>Slow Productivity</em></a>: "pseudo-productivity" &mdash; the use of visible activity as a proxy for actual productive effort. In knowledge work, where output is hard to measure, looking busy becomes the default metric. And few things look busier than a leadership team generating frameworks, memos, and alignment sessions about the importance of not being busy.</p>
+
+  <h2>Why leaders fall into this trap</h2>
+
+  <p><strong>Talking about execution is easier than executing.</strong> Writing a compelling message about focus takes an afternoon. Actually killing projects, reassigning people, consolidating teams, and telling someone their work no longer matters &mdash; that's painful, political, and slow. Cultural messaging becomes a substitute for hard decisions, not a precursor to them.</p>
+
+  <p><strong>Leaders replicate the visible artifacts of what great companies did.</strong> They import the speeches, the memos, the frameworks. But what made those companies great was usually invisible: what they <em>stopped</em> doing, who they let go, what they shipped in half the time by cutting the scope in half. The narrative layer of good leadership gets reproduced without the operational substance underneath.</p>
+
+  <p><strong>Alignment work is asymmetric in its costs.</strong> For the handful of executives in the leadership Slack channel, these conversations are genuinely clarifying. They build shared language and reinforce commitment. But for the engineer three levels down, the signal is: read this, attend this, absorb this &mdash; and also, ship faster. Leadership generates overhead that flows downhill while calling for less of it.</p>
+
+  <p><strong>Cultural messaging absorbs executive anxiety.</strong> When leaders feel something is wrong but aren't sure which operational lever to pull, communicating about the problem absorbs that anxiety. It's visible. It generates engagement. It looks like leadership. But it functions as a sophisticated form of procrastination &mdash; staying busy at the meta-level to avoid confronting specific, uncomfortable decisions at the object level.</p>
+
+  <h2>What real focus looks like in practice</h2>
+
+  <p>If you study the cases where companies actually found focus, the common thread isn't more communication. It's less. Fewer products. Fewer meetings. Fewer people. Fewer priorities explained in fewer words. The communication that does happen is short, directive, and followed immediately by structural change.</p>
+
+  <p>When Steve Jobs returned to Apple in 1997, the company was, <a href="https://www.entrepreneur.com/growing-a-business/how-steve-jobs-saved-apple/220604">by his own account</a>, "90 days from being insolvent." There were twelve different versions of the Macintosh and dozens of other products that neither Jobs nor his customers could make sense of. He didn't commission a strategy offsite. He drew a two-by-two grid on a whiteboard &mdash; consumer and pro, desktop and portable &mdash; and <a href="https://www.inc.com/jeff-haden/steve-jobs-saved-apple-by-overcoming-divestiture-aversion-it-will-work-for-you-too/91303708">cut 70% of the product line</a>. Four products survived. <a href="https://money.cnn.com/1997/03/14/technology/apple/">4,100 employees were let go</a> &mdash; 31% of the payroll. One year later, Apple posted a $309 million profit.</p>
+
+  <p>He didn't ask everyone to read an article about focus. He focused.</p>
+
+  <p>When Shopify's COO Kaz Nejatian decided the company had a meeting problem in January 2023, he didn't schedule a meeting about it. He <a href="https://www.fastcompany.com/90888605/shopify-exec-this-is-what-happened-when-we-canceled-all-meetings">canceled every recurring meeting with more than two people, company-wide, effective immediately</a>. He banned all meetings on Wednesdays. He told employees to wait two weeks before adding anything back and to be "really, really critical" about what they brought back. The move <a href="https://fortune.com/2023/01/03/shopify-cutting-meetings-worker-productivity/">deleted 10,000 calendar events &mdash; 76,500 hours of meetings</a>. Shopify projected it would reclaim 322,000 hours and ship roughly 25% more projects that year. As Nejatian put it in a <em>Fast Company</em> essay: meetings are a bug, not a feature of work. <a href="https://www.npr.org/2023/02/15/1156804295/shopify-delete-meetings-zoom-virtual-productivity">An engineer told NPR</a> it was the first time in years he'd been able to do what he was hired to do: write code all day.</p>
+
+  <p>The pattern is consistent. The real test of focus isn't what leadership says &mdash; it's what disappears. How many projects got killed this quarter? How many meetings were removed from the calendar? Did a feature get cut from the roadmap? Did a team get consolidated? If the answer to most of those is "not yet, but we're aligning on the framework," then what you have is performative urgency &mdash; the aesthetic of discipline without the substance of it.</p>
+
+  <h2>The way out</h2>
+
+  <p>None of this implies that the leaders are insincere. The pattern is so common precisely because it afflicts smart, well-intentioned people who care deeply about their companies. The gap isn't in motivation. It's in the unconscious conflation of <em>communicating about discipline</em> with <em>being disciplined</em>.</p>
+
+  <p>The Perlow team's research in HBR found that <a href="https://hbr.org/2017/07/stop-the-meeting-madness">real improvement in meeting culture requires systemic change, not discrete fixes</a>. You can't solve communication overhead by adding another layer of communication about the overhead problem. You have to change the structure: what's on the roadmap, who owns what, how decisions get made, and what gets cut.</p>
+
+  <p>The healthiest version of this transition is to deliver the message once, make the structural changes that back it up, and then let the structure carry the urgency so the rhetoric can quiet down. The goal is a company where focus is embedded in how work is organized &mdash; not in how often leaders remind people to be focused.</p>
+
+  <blockquote>The surest sign that a company has actually found its focus is that people have less to talk about, not more. The calendar gets lighter. The roadmap gets shorter. The Slack messages get rarer. Silence, not speeches, is the sound of a team that knows what it's doing.</blockquote>
+
+  <p class="closing">The hardest thing for a leader to learn is that sometimes the most productive thing you can do is stop producing. Stop writing the memo. Stop assigning the reading. Stop scheduling the alignment session. Go find one thing on the roadmap that shouldn't exist anymore, and kill it. That's focus. Everything else is a conversation about focus.</p>
+
+  <div class="sources">
+    <h3>Sources</h3>
+    <ol>
+      <li>Startup Genome Project. <a href="https://startupgenome.com/articles/a-deep-dive-into-the-anatomy-of-premature-scaling">"A Deep Dive into the Anatomy of Premature Scaling."</a> Study of 3,200+ high-growth technology startups, 2011.</li>
+      <li>Pfeffer, J. & Sutton, R.I. <a href="https://www.gsb.stanford.edu/faculty-research/books/knowing-doing-gap-how-smart-companies-turn-knowledge-action"><em>The Knowing-Doing Gap: How Smart Companies Turn Knowledge into Action.</em></a> Harvard Business School Press, 2000.</li>
+      <li>Horowitz, B. <a href="https://a16z.com/peacetime-ceo-wartime-ceo/">"Peacetime CEO / Wartime CEO."</a> Andreessen Horowitz, 2011.</li>
+      <li>Perlow, L.A., Hadley, C.N., & Eun, E. <a href="https://hbr.org/2017/07/stop-the-meeting-madness">"Stop the Meeting Madness."</a> <em>Harvard Business Review</em>, July&ndash;August 2017.</li>
+      <li>Microsoft. <a href="https://www.microsoft.com/en-us/worklab/work-trend-index">"Work Trend Index: 2023 Annual Report."</a> Survey of 31,000 workers across 31 countries.</li>
+      <li>Microsoft. <a href="https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday">"Breaking Down the Infinite Workday."</a> Work Trend Index, 2025.</li>
+      <li>Newport, Cal. <a href="https://www.amazon.com/Slow-Productivity-Accomplishment-Without-Burnout/dp/0593544854"><em>Slow Productivity: The Lost Art of Accomplishment Without Burnout.</em></a> Portfolio/Penguin, 2024.</li>
+      <li>Isaacson, Walter. <em>Steve Jobs.</em> Simon & Schuster, 2011. Via <a href="https://www.entrepreneur.com/growing-a-business/how-steve-jobs-saved-apple/220604">Entrepreneur</a>.</li>
+      <li>Haden, Jeff. <a href="https://www.inc.com/jeff-haden/steve-jobs-saved-apple-by-overcoming-divestiture-aversion-it-will-work-for-you-too/91303708">"Steve Jobs Saved Apple by Overcoming Divestiture Aversion."</a> <em>Inc.</em>, 2025.</li>
+      <li><a href="https://money.cnn.com/1997/03/14/technology/apple/">"Apple to lay off 4,100."</a> CNN Money, March 14, 1997.</li>
+      <li>Nejatian, Kaz. <a href="https://www.fastcompany.com/90888605/shopify-exec-this-is-what-happened-when-we-canceled-all-meetings">"This Is What Happened When We Canceled All Meetings."</a> <em>Fast Company</em>, May 2023.</li>
+      <li><a href="https://fortune.com/2023/01/03/shopify-cutting-meetings-worker-productivity/">"Shopify Is Axing All Meetings Involving More Than Two People."</a> <em>Fortune</em>, January 2023.</li>
+      <li><a href="https://www.npr.org/2023/02/15/1156804295/shopify-delete-meetings-zoom-virtual-productivity">"Shopify Announced the End of Meetings As We Know Them."</a> NPR, February 2023.</li>
+    </ol>
+  </div>
+
+</article>
+</body>
+</html>
